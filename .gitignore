@@ -1,0 +1,5 @@
+_build/
+gameplay-test-results.json
+gameplay-test-screenshots/
+*.autosave
+PLAN.md
